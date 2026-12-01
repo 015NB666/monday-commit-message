@@ -1,0 +1,1 @@
+fix: Monday prod outage — Friday's deploy renamed the users table, the Monday cron still queried the old name, and the on-call was asleep
